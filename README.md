@@ -28,7 +28,7 @@ Features
 
 Live Website
 
-"Visit My Portfolio" (https://gift-nyabuti.github.io)
+"Visit My Portfolio" https://arita-artif.github.io/Gift-nyabuti.github.io/
 
 GitHub Profile
 
